@@ -1,0 +1,522 @@
+### Chunk 1: General Information and Influence
+
+* **Publisher:** *Foreign Affairs* is an American magazine published by the Council on Foreign Relations (CFR), a nonprofit, nonpartisan think tank.
+* **Purpose:** The magazine focuses on international relations and U.S. foreign policy.
+* **Founding:** It was founded on September 15, 1922.
+* **Format:** The print edition is published every two months, while the website publishes articles daily.
+* **Influence:** It is considered one of the most influential foreign-policy magazines in the U.S. and has published seminal articles, including George Kennan's "X Article" (1947) and Samuel P. Huntington's "The Clash of Civilizations?" (1993).
+* **Contributors:** Notable authors include Hillary Clinton, Colin L. Powell, Francis Fukuyama, and Joseph Nye.
+
+### Chunk 2: Historical Context (1922-1945)
+
+* **Predecessor Publications:** *Foreign Affairs* succeeded the *Journal of International Relations* (1910-1922) and the *Journal of Race Development* (1911-1919).
+* **Early Leadership:** Archibald Cary Coolidge of Harvard University was the first editor. Hamilton Fish Armstrong served as the first managing editor, and his sisters, Margaret and Helen, designed the magazine's logo and lettering.
+* **Content:** The first issue featured articles by former Secretary of State Elihu Root and future Secretary of State John Foster Dulles.
+* **Diversity in Authorship:** In 1925, the magazine published a series of articles by prominent African American intellectual W. E. B. Du Bois. In the late 1930s, American journalist Dorothy Thompson also contributed.
+
+### Chunk 3: Post-WWII and Cold War Era (1945-1991)
+
+* **Rise to Prominence:** The magazine gained significant prominence after World War II as U.S. foreign relations became a central political issue.
+* **Key Articles:** This period saw the publication of George F. Kennan's doctrine of containment (July 1947), which became the basis for American Cold War policy.
+* **Policy Influence:** Louis Halle's 1950 article, "On a Certain Impatience with Latin America," helped to justify U.S. policy toward Latin America during the Cold War.
+* **Secretaries of State:** The text notes that eleven U.S. secretaries of state have contributed essays to the magazine.
+
+### Chunk 4: Recent History (1991-Present)
+
+* **Readership Growth:** Since the end of the Cold War and the 9/11 attacks, the journal's readership has grown significantly. As of April 2021, the print magazine had a readership of 303,000, and its website had 1.2 million unique monthly visitors.
+* **Key Articles:** The Summer 1993 issue published Samuel P. Huntington's influential "Clash of Civilizations?" article. Other notable content includes an article on Iran's Supreme Leader by Akbar Ganji (2013) and a controversial piece on Russia by Yulia Tymoshenko (2007).
+* **Controversies:** The text mentions a controversy surrounding a 2003 book review by Kenneth Maxwell, which led to a dispute over editorial policy concerning Henry Kissinger.
+* **Website and Redesign:** The magazine launched its website, ForeignAffairs.com, in 2009. In 2013, the magazine was redesigned to include a photograph on the cover and an extensive interview with a newsmaker in each issue.
+
+### Chunk 5: Editorial and Book Review Sections
+
+* **Book Reviews:** Since its founding, *Foreign Affairs* has included a long book review section. The first book review editor was William L. Langer.
+* **Early Reviewers:** Harry Elmer Barnes authored a recurring section titled "Some Recent Books on International Relations" beginning with the first issue in 1922.
+* **Review Structure:** The book review section is currently organized into long review essays and a "Recent Books" section with shorter reviews. This section is further broken down into specific subject categories, each with a designated reviewer. Examples include "Political and Legal" reviewed by G. John Ikenberry and "Middle East" reviewed by Lisa Anderson.
+
+### Chunk 6: Influence and Editors
+
+* **Influence on Policymakers:** The magazine is considered an important forum for debate among academics and policymakers. In 1996, Deputy Secretary of State Strobe Talbott stated that "Virtually everyone I know in the foreign policy-national security area of the Government is attentive to *Foreign Affairs*."
+* **Impact Factor:** The journal's 2023 impact factor was 6.3, ranking it second out of 166 journals in the "International Relations" category.To divide the provided data into chunks, I'll organize it into logical sections based on the thematic categories already present in the text, such as "Beginnings," "Oldest pages in each namespace," "First Main Page section appearances," etc. Each chunk will be labeled with a chunk number and a title corresponding to the section or a logical grouping of related information. The division aims to keep related records together while making the data more manageable. Below is the data split into chunks with clear labels.
+
+---
+
+### Chunk 1: Beginnings
+**Content:**
+- **First page and edit**: HomePage on 19:27, 15 January 2001
+- **First non-stub/list article**: AfghanistaN on 16 January 2001
+- **First named user**: ScottMoonen on 16 January 2001
+- **User with the earliest creation date per Special:ListUsers**: WojPob on 29 January 2001
+- **User with ID number 1**: Damian Yerrick on 29 September 2001
+- **First biographical article**: ThomasReid on 00:10, 17 January 2001
+- **First biographical article of a living person**: William Alston on 00:13, 17 January 2001
+- **First biographical article of a woman**: Rosa Parks on 17:32, 21 January 2001
+- **First biographical article to be updated after the subject's death**: Jack Lemmon on 22:55, 28 June 2001
+- **First image**: http://www.8ung.at/hansjoergbrugger/geige.gif on 19:03, 19 January 2001
+- **First file page**: Simon and Garfunkel - Bridge over Troubled_Water.ogg, 4 August 2002
+- **First JPG**: http://www.lclark.edu/~nilsen/nilsenfam.jpg at HumanComputerInteraction on 10:12:44, 25 January 2001
+- **First PNG**: turtle.png at Logo (programming language) on 30 March 2001
+- **First PNG with full URLs**: http://www.pobratyn.com/data/wikipedia-banner.png and http://www.pobratyn.com/data/wikipedia-banner2.png at User:WojPob/banners on 12 June 2001
+- **First SVG**: File:Cirles of confusion lens diagram.svg on 13 January 2003
+- **First used picture to be officially hosted on Wikipedia's servers**: http://www.wikipedia.com/images/eca311.jpg at Golden Gate Bridge on 31 July 2001
+- **First image uploaded to MediaWiki**: mark_twain.jpg
+- **First featured article (FA)**: TheCanonofScripture, MathematicalGrouP, and NewZealand on 23:53, 21 January 2001
+- **First redirect**: SnowBOARDING
+- **First attempted free link**: [[test]] on 28 January 2001
+- **First successful free link**: [[word]] on 18 February 2001
+- **First page not created as CamelCase**: Alabama on 19 February 2001
+- **First free link in an article**: AfricA on 20 February 2001
+- **Oldest surviving edit without intervention**: UuU on 20:08, 16 January 2001
+- **First page deletion**: AfGhanistan on 24 January 2001
+- **First subpage**: AtlasShrugged/TaggartTranscontinental on 29 January 2001
+- **Revision with ID number 1**: Wikipedia:Wikipedians on 14:25, 26 January 2002
+- **Last surviving article created in the main namespace by an anonymous user**: Instituto Nacional de Estudios Históricos de la Revolución Mexicana on 5 December 2005
+- **First edit made from outer space**: List of spacewalks 2015–2024 by Astro Christina on 18:16, 17 November 2019
+
+---
+
+### Chunk 2: Oldest Pages in Each Namespace
+**Content:**
+- **Main**: HomePage on 19:27, 15 January 2001
+- **Talk**: Christianity/Archive 1 on 26 January 2001
+- **User**: ScottMoonen on 16 January 2001
+- **User talk**: Damian Yerrick on 1 October 2001
+- **Wikipedia**: UuU on 16 January 2001
+- **Oldest page that was created in the Wikipedia namespace and not moved from mainspace**: Wikipedia:User preferences help, first recorded edit 27 January 2002 but probably created the day before
+- **Wikipedia talk**: Contents/CategorySchemesTalk on 27 January 2001
+- **Special**: RecentChanges on 16 January 2001
+- **Help**: Starting a new page on 16 April 2001
+- **Help talk**: Starting a new page on 26 July 2001
+- **Portal**: Current events/October 2003 on 15 November 2001, followed by Current events/April 2002 on 29 November 2001
+- **Portal talk**: Current events/Background articles for ongoing events on 28 October 2002
+- **File**: Tetris-branch.png on 18:48:31, 26 January 2002
+- **File talk**: WikiEditsAug2002.JPG on 12 August 2002
+- **Template**: {{Periodic table}} on 02:27, 30 September 2002
+- **Template talk**: Chembox on 28 March 2003
+- **MediaWiki**: Recentchangestext on 13 February 2003
+- **MediaWiki talk**: Recentchangestext on 15 February 2003
+- **Category**: Futurama on 30 May 2004
+- **Category talk**: World War II on 30 May 2004
+- **Module talk**: Infobox military conflict on 18 February 2005
+- **Module talk**: Convert on 19 February 2013
+- **MOS**: MOS:DP on 26 November 2005 (this was considered in the main namespace until 12 September 2024)
+- **MOS talk**: MOS talk:IDENTITY on 13 October 2008 (this was considered in the talk namespace until 12 September 2024)
+- **Module**: Location map/data/United Kingdom Edinburgh/doc on 22 June 2006
+- **Oldest page that was created in the Module namespace**: Citation on 25 August 2012
+- **TimedText**: They Are Night Zombies!! - Sufjan Stevens - clip.ogg.en.srt on 1 November 2012
+- **TimedText talk**: They Are Night Zombies!! - Sufjan Stevens - clip.ogg.en.srt on 1 November 2012
+- **Draft**: List of sex symbols on 17 October 2001
+- **Oldest page that was created in the Draft namespace**: Example on 17 December 2013
+- **Draft talk**: List of sex symbols/Archive 1 on 16 October 2001
+- **Draft talk**: Example on 17 December 2013
+- **Event**: Event:Sandbox/VWalters-WMF/en-qs-test on 19 February 2025
+- **Event talk**: Event talk:Wikicurious Pi Day SXSW 2025 on 1 March 2025
+
+---
+
+### Chunk 3: First Main Page Section Appearances
+**Content:**
+- **Main Page**: "This is the new WikiPedia!" on 15 January 2001
+- **In the news**: 
+  - September 11 attacks
+  - Dudley Moore (Recent deaths)
+  - 2019–20 coronavirus pandemic (Special header) from 16 March 2020 to 29 January 2021
+- **On this day**: Various articles on 21 October 2002
+- **Today's featured article**: Wolfgang Amadeus Mozart on 22 February 2004
+- **Did you know**: Pencil sharpener on 22 February 2004
+- **Picture of the day**: Virgin River Narrows on 14 May 2004
+- **Today's featured list**: List of signs and symptoms of diving disorders on 13 June 2011
+- **Wikipedia's first picture of the day**: Virgin River Narrows, a 16-mile long slot canyon in Utah, featured in a 2010 National Geographic list of the 100 Best American Adventure trips.
+
+---
+
+### Chunk 4: Articles
+**Content:**
+- **Longest current articles**:
+  - That is a list or timeline: 2024 United States House of Representatives elections in California (731,135 bytes as of 9 July 2025)
+  - That is not a military or political list: List of nominees for the Nobel Prize in Physiology or Medicine (665,164 bytes as of 9 July 2025)
+  - That is a featured list: List of Falcon 9 and Falcon Heavy launches (621,414 bytes as of 9 July 2025)
+  - That is not a list or timeline: Gaza genocide (602,769 bytes as of 9 July 2025)
+  - That is not a military or political article: Tartan (554,871 bytes as of 9 July 2025)
+  - That is a biography: Joe Biden (495,065 bytes as of 25 June 2025)
+  - That is a non-political biography: Tom Brady (487,395 bytes as of 25 June 2025)
+  - That is a good article (GA): Philippines (480,423 bytes as of 9 July 2025)
+  - That is a featured article: Lady Gaga (381,301 bytes as of 9 July 2025)
+- **Shortest current articles**:
+  - That is a featured article: Miss Meyers (9,417 bytes as of 9 July 2025)
+  - That is a featured list: List of The Unit episodes (4,745 bytes as of 9 July 2025)
+  - That is a good article (GA): M-122 (Michigan highway) (4,173 bytes as of 9 July 2025)
+- **Longest article at creation date**: List of subnational entities by Human Development Index by WikiMacaroons on 23:08, 15 March 2025 (+2,075,398 bytes)
+- **List divided into the most list articles**: United States National Register of Historic Places listings (3,062 lists as of 15 April 2025)
+- **Articles with the most references**:
+  - 1559–1562 French political crisis (1,202 references as of 9 July 2025)
+  - That is a list or timeline: 20th-century municipal history of Quebec (1,095 references as of 9 July 2025)
+  - That is a biography: Joe Biden (848 references as of 30 June 2025)
+- **Most-used reference in an article**: List of marine bony fishes of South Africa (1,378 pointers to one reference on 25 February 2024)
+- **Most unique footnotes in one article**: 24-cell (180 footnotes on 18 March 2024)
+- **Most hatnotes for one article**: Enclosed Alphanumerics (eight separate hatnotes)
+- **Longest article revision ever**: List of subnational entities by Human Development Index on 01:09, 18 March 2025 (2,081,376 bytes)
+- **Longest table of contents**: Winning streak (602 headings on 00:59, 28 October 2018)
+- **Longest time an article had no sources of any kind**: Blade Runner 3: Replicant Night from 22 August 2001 to 13 June 2021 (19 years, 295 days)
+- **Longest time an article had no inline or explicitly cited sources**: Same as above
+- **Longest continuously featured article**: Byzantine Empire (26 May 2001 – 18 April 2025; 23 years, 327 days)
+- **Longest continuously good article (never removed, and never promoted to featured article status)**: Great Comet of 1882 (since 26 September 2005; 19 years, 307 days)
+- **Shortest FA ever**: Tropical Depression Ten (2005) on 08:22, 4 September 2014 (8,475 bytes)
+- **Most successful FA nominations by a Wikipedian**: Wehwalt (237 nominations as of 14 April 2025)
+- **Most successful DYK nominations by a Wikipedian**: PFHLai (1,002 nominations as of 12 April 2025)
+- **Most successful DYK creations and expansions by a Wikipedian**: Gerda Arendt (1,968 creations/expansions as of 12 April 2025)
+- **Shortest time between article creation and appearance on the Main Page in DYK**: Benjamin Loxley, created at 14:15, 24 July 2015 (UTC) by Doug Coldwell and added to the Main Page at 01:20, 26 July 2015 (UTC). (36 hours and 5 minutes)
+- **Longest time between FA promotion and appearance on Main Page as TFA**: Crawford expedition from 23 November 2006 to 25 May 2019 (12 years, 183 days)
+
+---
+
+### Chunk 5: Talk Pages
+**Content:**
+- **Longest time between the creation of an article and that of its talk page**:
+  - For a non-redirect: Celestial globe, created by an unknown user between 20 December 2001 and 25 January 2002, talk page created on 6 July 2020
+  - For an article that has never been a redirect: Theatre Owners Booking Association, created on 10 May 2005, talk page created on 24 December 2020
+  - For a redirect: PopularMusic, created as an article on 16 January 2001, talk page created on 6 July 2020
+- **Longest time between any two edits on a talk page**: Talk:Emmer wheat, for the redirect Emmer wheat, 7,352 days by MJL
+- **Longest time between the creation of a blank talk page and its next edit**: Talk:MySQLPHP, for the redirect MySQLPHP, which was blank for 6,241 days between 21 October 2004 and 22 November 2021
+- **Largest talk page, including archives, for any namespace**: Wikipedia talk:Manual of Style (151.96 MB as of March 29, 2024)
+  - For an article: Donald Trump (26.71 MB as of March 29, 2024)
+  - For a user: Jimbo Wales (72.61 MB as of March 29, 2024)
+  - For a MediaWiki page: Spam-blacklist (10.52 MB as of March 29, 2024)
+  - For a template: Convert (6.92 MB as of March 29, 2024)
+  - For a help page: Citation Style 1 (16.01 MB as of March 29, 2024)
+- **Most non-date-based archives of a**:
+  - Mainspace talk page: Main Page (208)
+  - Mainspace talk page that is not the Main Page: Donald Trump (187) and Jesus (137)
+  - User talk page: Jimbo Wales (259)
+  - That is a talk page of a user subpage: Daniel Mietchen/SuggestBot (90)
+  - Wikipedia talk page: Requests for adminship (270)
+  - Wikipedia namespace page (for discussions): Wikipedia:Teahouse/Questions (1,247)
+  - File talk page: Same-sex marriage in the United States.svg (18)
+  - MediaWiki talk page: Common.js (23)
+  - Template talk page: {{Infobox person}} (39)
+  - Help talk page: Citation Style 1 (97)
+  - Category talk page: Living people (4)
+  - Portal talk page: Current events (13)
+  - Module talk page: WikiProject banner (15)
+
+---
+
+### Chunk 6: Views
+**Content:**
+- **Most visited page**: Main Page, followed by Special:Search and Special:Random
+- **Most visited article**: YouTube, followed by Wiki and then Facebook
+- **Most visited article that is not about a website**: United States, followed by Donald Trump
+- **Most visited article that is not about a website nor related specifically to the United States**: Elizabeth II, followed by India and then Cristiano Ronaldo
+- **Most visits to the Main Page on a single day**: 67,166,302 views, on 26 July 2016
+- **Most visited article on a single day**: Chadwick Boseman on 29 August 2020 (9,929,065 views)
+- **Most visited article on a single day that was not just after the subject's death**: Pope Leo XIV on 8 May 2025 (7,581,477 views)
+
+---
+
+### Chunk 7: Edits
+**Content:**
+- **Most edited pages (as of May 7, 2025)**:
+  - In any namespace: Wikipedia:Administrator intervention against vandalism (2,068,414 edits)
+  - In the Main namespace: List of WWE personnel (58,809 edits)
+  - That is not a list: United States (51,976 edits)
+  - In Talk: Main Page (155,633 edits)
+  - Talk pages that are a talk page of real articles: Donald Trump (96,020 edits)
+  - In User: Cyde/List of candidates for speedy deletion/Subpage (991,611 edits)
+  - Userpages that are not redirects: AmandaNP/UAA/Time (556,238 edits)
+  - Userpages that are not subpages: Gerda Arendt (20,839 edits)
+  - In User talk: Jimbo Wales (165,281 edits)
+  - Which are subpages: ImageTaggingBot/log (45,315 edits)
+  - In Wikipedia talk: Did you know (145,976 edits)
+  - In MediaWiki: Spam-blacklist (6,483 edits)
+  - In MediaWiki talk: Spam-blacklist (27,354 edits)
+  - In Template: Cratstats (113,688 edits)
+  - Templates that are used in the Main namespace: COVID-19 pandemic data (89,431 edits)
+  - In Template talk: Did you know (410,629 edits)
+  - In Portal: Current events/Sports/Sidebar (44,675 edits)
+  - In Help talk: Citation Style 1 (34,190 edits)
+  - In Draft: Sandbox (60,138 edits)
+  - In Module: Syrian Civil War detailed map (18,634 edits)
+- **Most-edited namespace**: Main
+- **Least-edited namespace**: Unknown
+- **Article edited by the largest number of users**: Wikipedia (13,671 editors)
+- **Page edited by the largest number of users outside of the mainspace**: Wikipedia:Sandbox (12,024 editors as of 15 July 2019)
+- **Article unedited for the longest time**: See Wikipedia:Database reports/Forgotten articles
+- **Most edits to one article in a single day**: 7 July 2005 London bombings (2,857 edits in 24 hours)
+- **Most edits by a bot**: MalnadachBot (11,637,095 edits as of 28 April 2023)
+- **Most edits by a Wikipedian**: Ser Amantio di Nicolao (6,427,808 edits as of 27 March 2025)
+- **Most edits by a single IPv4 address**: 84.90.219.128 (53,065 edits as of 29 March 2024)
+- **Most edits by a single IPv6 address**: 2601:188:180:B8E0:65F5:930C:B0B2:CD63 (15,826 edits as of 29 March 2024)
+- **Most edits by an IPv6 subnet**: 240D:1A:4B5:2800::/64 (76,605 edits as of 27 June 2022)
+- **Largest single contributing edit by a Wikipedian**: List of subnational entities by Human Development Index by WikiMacaroons on 23:08, 15 March 2025 (+2,075,398 bytes)
+- **Longest time between site-wide edits**: Approximately 43 hours between 16:00, 6 June 2004 and 02:40, 8 June 2004
+- **Longest time between site-wide edits not due to software issues or blackouts**: 68,424 seconds (19 hours and 24 seconds) between an edit to UnitedStates by office.bomis.com on 23:47:31, 15 January 2001 and another edit to UnitedStates by office.bomis.com on 18:47:55, 16 January 2001
+- **Longest gap between two edits by a user account**: 18 years, 3 months and 6 days by Cyanide Dreams Ni - from 16 April 2007 to 30 July 2025
+- **Longest known gap between two edits from an IP address**: 20 years, 9 months, and 2 weeks by 24.107.65.221 – from 20 April 2003 to 4 February 2024
+- **Longest time between edits to a page in the main namespace**: Antiballistic Missile Treaty from 15:51, 25 February 2002 to 18:59, 28 January 2025 (22 years, 338 days)
+- **Longest time between edits to a page in the main namespace, excluding redirects**: Moscow trials of 1938 from 20:25, 10 October 2010 to 15:05, 4 April 2023 (13 years, 176 days)
+- **Longest time between edits to an article in the main namespace, excluding redirects and disambiguation pages**: Salva congruitate from 09:04, 14 October 2013 to 22:32, 12 August 2024 (10 years, 303 days)
+- **Longest time between edits to an article in the main namespace, discounting bot edits**: Benda, Guinea from 21:03, 7 March 2009 to 14:20, 11 October 2024 (15 years, 218 days)
+- **Longest time between edits to a page outside the main namespace**: User:Vulture from 03:02, 19 November 2004 to 17:10, 28 January 2023 (18 years, 70 days)
+
+---
+
+### Chunk 8: Title Length
+**Content:**
+- **Longest article title**: Cneoridium dumosum (Nuttall) Hooker F. Collected March 26, 1960, at an Elevation of about 1450 Meters on Cerro Quemazón, 15 Miles South of Bahía de Los Angeles, Baja California, México, Apparently for a Southeastward Range Extension of Some 140 Miles (250 characters)
+- **Which is a redirect**: 3.1415926535897932384626433832795028841971693993751058209749445923078164062862089986280348253421170679821480865132823066470938446095505822317253594081284811174502841027019385211055596446229489549303819644288109756659334461284756482337867831652712019091456 (255 characters)
+- **Which is a list**: List of campaign organisations supporting Remain in the 2016 United Kingdom European Union membership referendum (112 characters)
+- **Which is a disambiguation page**: D-beta-D-heptose 7-phosphate kinase/D-beta-D-heptose 1-phosphate adenylyltransferase (84 characters)
+- **Longest article title without spaces**: Lopado­temacho­selacho­galeo­kranio­leipsano­drim­hypo­trimmato­silphio­karabo­melito­katakechy­meno­kichl­epi­kossypho­phatto­perister­alektryon­opte­kephallio­kigklo­peleio­lagoio­siraio­baphe­tragano­pterygon (211 characters)
+- **Which is a redirect**: Lopado­temacho­selacho­galeo­kranio­leipsano­drim­hypo­trimmato­silphio­karabomelito­katakechy­meno­kichl­epi­kossypho­phatto­perister­alektryon­opte­kephallio­kigklo­peleio­lagoio­siraio­baphe­tragano­pterygon (210 characters)
+- **Largest full typed number with an article**: 100,000,000,000
+- **Smallest full typed number with an article**: -1
+- **Earliest year with an article**: 678 BC
+- **Latest year with an article**: 2035
+- **Which is a redirect on a non-main namespace**: Wikipedia:Oh I say, what are you doing? Come down from there at once! Really, you're making a frightful exhibition of yourself. (128 characters)
+- **Articles with the shortest titles**:
+  - 36 articles with titles of a single ASCII character: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z
+  - 132 articles with titles of a single Unicode character: À, Á, Ã, Â, Ä, Å, Ą, Æ, Ą́, Ą̃, Ả, È, É, Ê, Ë, Ę, Ę́, Ì, Í, Î, Ï, Ò, Õ, Ó, Ö, Ø, Ú, Û, Ü, Ā, Ă, Ć, Ĉ, Ċ, Č, Ç, Ď, Ė, Ě, Ģ, Ĝ, Ğ, Ġ, Ꞡ, Ĥ, Ĵ, Ń, Ň, Ñ, ŉ, Ŕ, Ř, Ś, Ŝ, ß, Ť, Ŭ, Ź, Ż, Ɓ, Ƃ, Ƅ, Ƈ, Ɗ, Ƌ, Ə, Ƒ, Ɨ, Ƙ, Ɯ, Ɲ, Ɵ, Ơ, Ƥ, Ƭ, Ʈ, Ư, Ʊ, Ʋ, Ƴ, Ƹ, Ƽ, Ǧ, Ǩ, Ȋ, Ȥ, Ȧ, Ȳ, Ý, Ɪ ,ݙ ,ݭ, Ḍ, Ḑ, Ḥ, Ḫ, Ḱ, Ḷ, Ḿ, Ṛ, Ṣ, Ṭ, Ẋ, Ẓ, Ž, Ẽ, ←, ↑, →, ↓, ∂, ∆, ≡, ≤, ⊿, ✕, ⱺ, 了, 京, 侍, 內, 兩, 圓, 林, 桂, 申, 神, 膾, 蜀, 道, 郡, 部, 鄂, 酒, 阝, 餅, 鲁
+
+---
+
+### Chunk 9: Links
+**Content:**
+- **Page linked to by most other pages**: Wikipedia:WikiProject (11,793,258 links as of 24 April 2025)
+- **Article in main namespace with most inbound links**: Network address translation (1,855,283 links as of 29 March 2024)
+- **Article or redirect linked to by most other articles**: ISBN (identifier) (1,569,357 links as of 30 April 2025)
+- **Article linked to by most other articles in their own source text (not via templates)**: United States (354,529 links as of 30 April 2025)
+- **Most distinct outgoing links (list or list-like article)**: Index of Singapore-related articles (13,900 links as of 30 April 2025)
+- **Most distinct outgoing links (not a list or list-like article)**: Conservatism (5,308 links as of 30 April 2025)
+- **Article in most categories**: First Geneva Convention (247 categories as of 16 April 2025)
+- **Article in most categories (including hidden categories)**: List of ISO 639-2 codes (406 categories as of 16 April 2025)
+- **Non-convention article in most categories**: Shape of You (161 categories as of 16 April 2025)
+- **Most external links in one article**: List of MeSH codes (D02) (2,521 links as of 30 April 2025)
+- **Longest-lasting red link on Wikipedia**: Chaabane Younes on Portal:Current events/2005 January 4, created 25 September 2005, removed on 28 March 2023
+- **Longest lasting red link in an article**: Islamic Armed Movement on Abdelhak Layada, created 28 June 2006, removed 26 April 2022, re-added after page created on 28 April 2023
+- **Image linked on most pages**: File:Information.svg (4,751,058 links as of 28 April 2025)
+
+---
+
+### Chunk 10: Redirects
+**Content:**
+- **Article with the most redirects**: Hangul (7,111 redirects as of 29 April 2025)
+- **Excluding Unicode characters**: List of highways numbered 1000–1499 (5,796 redirects as of 29 April 2025)
+- **Excluding redirects to numerical lists**: OMICS Publishing Group (2,875 redirects as of 29 April 2025)
+
+---
+
+### Chunk 11: Disambiguation Pages
+**Content:**
+- **Disambiguation pages with the most "may refer to" entries**:
+  - St. Mary's Church (782 entries)
+  - Aliabad (522 entries)
+  - Hoseynabad (501 entries)
+  - Communist Party (disambiguation) (331 entries)
+  - Hasanabad (310 entries)
+- **Set index article with the most entries**: List of television episodes titled Pilot (1,641 entries as of 6 February 2021)
+- **Oldest known disambiguation hatnote**: Nirvana (band) and Nirvana (Buddhism), added to each article by Tim Shell on January 27, 2001
+
+---
+
+### Chunk 12: Consensus Participation
+**Content:**
+- **Largest unopposed request for adminship (RfA)**: DanCherek on 9 August 2022 (281 supports)
+- **Most recent unopposed RfA**: Sennecaster on 25 December 2024 (230 !votes)
+- **Largest unanimous (no opposes or neutrals) RfA**: Firefly on 11 March 2022 (246 !votes)
+- **Most recent unanimous RfA**: Sennecaster on 25 December 2024 (230 !votes)
+- **Lowest oppose-support ratio (requiring at least one oppose)**: theleekycauldron 2 on 17 August 2023 (1:313, or 0.00319)
+- **Lowest neutral-support ratio (requiring at least one neutral)**: JPxG on 02 November 2023 (1:248, or 0.00403)
+- **Most !votes on an RfA**: Tamzin in May 2022 (468 !votes)
+- **Fewest !votes on a successful RfA**: Smith03 in July 2003 (1:0:0 = 1)
+- **Most !votes on an RfB**: Juliancolton in July 2009 (302 !votes)
+- **Largest successful RfA**: Tamzin in May 2022 (482,907 bytes)
+- **Smallest successful RfA**: Marumari in August 2003 (196 bytes)
+- **First RfA with its own subpage**: TheCustomOfLife in August 2004
+- **First RfA started on its own subpage**: Chmod007, on 16 September 2004
+- **Most successful RfA nominator**: Wizardman, with 47 successful nominations
+- **Largest RFC**: Fox News (news): politics & science on 22 September 2022 (636,935 bytes)
+
+---
+
+### Chunk 13: Deletion
+**Content:**
+- **Oldest entry in the early deletion log**: Alan Millar/Status, by Larry_Sanger on 17:31:23, 28 February 2002
+- **Oldest entry in the modern deletion log**: Vivian Blaine, by Slowking Man on 03:20, 23 December 2004
+- **Most-deleted article**: The weather in London (123 times, 71 in the modern deletion log and 52 in the old one)
+- **Most deleted (and recreated) article**: Daniel Brandt (40 times)
+- **Longest deleted article**: Probability derivations for making low hands in Omaha hold 'em (305 KB)
+- **Article with the most deletion discussions**: Gay Nigger Association of America (41 discussions)
+- **Longest-running VfD**: Wikipedia:Articles for deletion/Le Punching-Ball et la Vache à lait : La Critique universitaire nord-américaine face au Surréalisme, from 30 March 2004 to 23 July 2022 (18 years, 115 days)
+- **Longest-running VfD with participation**: WikidPad, from 12 January 2005 to 26 July 2020 (15 years, 196 days)
+- **Longest-running AfD**: Disposal orbit, from 3 January 2006 to 8 July 2022 (16 years, 186 days)
+- **Slowest speedy delete**: Skillsville, nominated on 5 June 2025 at 22:01 UTC and deleted on 6 June 2025 at 10:42 UTC (12 hours, 41 minutes)
+- **With a never-deleted AfD**: Brent's T.V., nominated on 2 January 2006 and closed "speedy delete" on 7 July 2022 (16 years, 186 days)
+- **First daily deletion logpage**: 25 December 2004
+- **First monthly deletion logpage**: July 2004, created on 1 August
+- **Most AfDs in a single AfD daily logpage**: 251, on 19 December 2005
+- **Fewest AfDs in a single AfD daily logpage**: 0, on 22 February 2005
+- **Fewest AfDs in a single AfD daily logpage that wasn't due to server problems**: 16, on 17 May 2014
+- **Fewest VfDs on an AfD daily logpage**: 25, on several days in 2005 (4 January, 6 January, and 4 September)
+- **Fewest VfDs on one day of a VfD monthly logpage**: 17 days in 2004 with zero articles listed
+- **Most articles nominated in a single deletion discussion**: Mayoral elections (271 articles)
+- **Largest AfD page**: Mass killings under communist regimes (4th nomination), from December 2021 (510,874 bytes)
+- **Largest AfD talk page**: Mass killings under communist regimes (4th nomination) (194,232 bytes)
+- **Most !votes in an AfD discussion**: 301, on Esoteric programming languages (March 2006)
+- **Most !votes in a non-batched AfD**: 293, on Brian Chase (Wikipedia hoaxer) (December 2005)
+- **Most "keep" !votes in an AfD**: 146, on Brian Chase (Wikipedia hoaxer) (December 2005)
+- **Most "keep" votes in a VfD**: 226, on Flying Spaghetti Monster (August 2005)
+- **Most "delete" !votes in an AfD**: 214, on Esoteric programming languages (March 2006)
+- **Most "delete" !votes in a non-batched AfD**: 113, on Emily J. Hilscher (April 2007)
+- **Most "speedy keep" !votes in an AfD**: 17, on Veracity of statements by Donald Trump (3rd nomination) (May 2020)
+- **Most "speedy delete" !votes in an AfD**: 11, tied between Sophie Halliday, The GDT, Matt Boyd (amateur wrestler), and Internet Invasion of May 6th, 2007
+- **Most "merge" !votes in an AfD**: 124, on Brian Chase (Wikipedia hoaxer) (December 2005)
+- **Most "merge" !votes in an AfD that is not Brian Chase**: 76, on Covfefe (May 2017)
+- **Most "redirect" !votes in an AfD**: 48, on K-Love Fan Awards (June 2021)
+- **Most "transwiki" !votes in an AfD**: 15, tied between List of hello world programs, On the Jews and Their Lies (excerpts), and In Event of Moon Disaster
+- **Most "userfy" !votes in an AfD**: 9, tied between WebBoulevard and Wikimob
+- **Most "draftify" !votes in an AfD**: 10, on List of American films of 2023 (November 2020)
+- **Most "move" !votes in an AfD**: 21, on Ahmed Mohamed (student) (September 2015)
+
+---
+
+### Chunk 14: Languages
+**Content:**
+- **First language Wikipedia created**: English on 15 January 2001
+- **Article in the largest number of languages, including English (apart from the Main Page)**:
+  - Excluding test wikis: Turkey (331 languages)
+  - Including test wikis: Kurów (363 languages)
+- **Article in the largest number of languages, but not in English**: Radio Studio 54 Network (139 languages, previous English version deleted on 14 December 2020)
+- **Featured article on the most different language Wikipedias**: Mars (30 languages)
+- **Featured article or good article on the most different language Wikipedias**: Earth (37 languages)
+- **Featured article in the largest number of language Wikipedias but not in English**: World War II (22 languages)
+- **Featured list on the most different language Wikipedias**: List of Nobel laureates in Physics (16 languages)
+- **Language with the highest percentage of featured articles**: Italian Wikipedia (3.7%)
+
+---
+
+### Chunk 15: Files
+**Content:**
+- **Largest file on Commons**: File:Politparade.webm (4 GB)
+- **First sound**: File:SAMPA Q dot bomb wasp English RP.ogg, originally uploaded on 11:49, 20 July 2002
+- **Oldest existing files on Commons by format**:
+  - PNG: Wikipedia grey square.png, 10 October 2002
+  - JPEG: SesshuAmanohashidate.jpg, 21 February 2003
+  - MIDI: Piano Concerto No. 5 (E flat Major) - Movement 2 - Adagio un poco mosso.mid, 2 May 2004
+  - WAV: Sgeoct.wav, 16 September 2004
+  - OGG: Nl-Duits.ogg, 27 September 2004
+  - X-XCF: Map of Italy.xcf, 14 November 2004
+  - OGV: Lsf exo chiffres abc.ogv, 16 November 2004
+  - PDF: Odell Hardware Company.pdf, 30 January 2005
+  - SVG+XML: Tectonic plates.svg, 10 September 2005
+  - VND.DJVU: Drei Register Arithmetischer ahnfeng zur Practic.djvu, 24 June 2006
+  - TIFF: Aries and Musca Borealis2.tif, 16 March 2009
+  - WEBM: 2012-07-18 Market Street - San Francisco.webm, 7 November 2012
+  - X-FLAC: Wahwah.flac, 8 July 2013
+  - WEBP: Webp-minilogo.webp, 12 January 2017
+  - MPEG: Chopin - Waltz in E minor, B 56.mp3, 30 November 2017
+  - STL: Goat5k.stl, 1 January 2018
+- **Smallest image file**: Transparent_26Bytes.gif (26 bytes)
+- **Article with most pictures**: Comparison of European road signs (4,012 images)
+- **Most used picture**:
+  - In main namespace articles: Information.svg (4,776,141 times)
+  - Counting only links from main namespace articles: Question book-new.svg (407,468 times)
+- **Most edited picture**: 2022 Russian invasion of Ukraine.svg (1,198 edits as of 27 February 2025)
+- **Oldest picture on the English Wikipedia's record**: marahuana warning.png on 14:07:29, 25 January 2002
+- **Oldest picture accessible under current MediaWiki records**: Tetris-branch.png on 18:48:31, 26 January 2002
+- **Oldest currently-accessible image revision**: Hoaxed photo of the Loch Ness monster.jpg on 10:51, 15 March 2003
+- **Oldest entry in the modern upload log**: Mini Christmas tree.png by Fredrik on 23 December 2004
+- **Oldest own work file uploaded**: 1934 Chevrolet Master Sedan.jpg, taken in 1950, and uploaded in 2014 by BeenAroundAWhile
+- **Oldest image on Commons**: Wikipedia grey square.png, 10 October 2002
+- **Largest image file**: Vienna-big.tif, 38,970 x 36,186 (1,410,168,420 pixels), 3.94 gigabytes
+- **Largest JPG file**: “Declaration of victory after the Battle of Leipzig on 18 October 1813”.jpg, 64,172 x 45,559 (2,923,612,148 pixels), 1.49 gigabytes
+- **Largest PNG file**: Feuerwehr Trogen GAN Hof04582 psms16 RAW PS202108301056_20211120ABCDx16 2,7GP.png, 65,520 x 43,860 (2,861,913,600 pixels), 3.23 gigabytes
+- **Highest-resolution image file**: Mandeldrop20210909 Power100 D-00001 ABC123 00001.png, 65,535 x 65,535 (4,294,836,225 pixels), 72.47 megabytes
+- **Highest resolution JPG**: Symbole Beyou .jpg, 65,500 x 65,500 (4,290,250,000 pixels), 192.41 megabytes
+
+---
+
+### Chunk 16: Vandalism
+**Content:**
+- **First vandalism**: MarylanD on 24 January 2001
+- **Longest undetected vandalism on**:
+  - An article: 2006 Thai coup d'état, from 18 December 2006 to 4 March 2025 (18 years, 76 days)
+  - A featured article: Halley's Comet from 8 March 2010 to 29 June 2024 (14 years, 113 days)
+  - A redirect page: Tu-160 from 23 February 2008 to 27 December 2024 (16 years, 308 days)
+  - A talk page: Healthcare industry from 27 July 2004 to 19 November 2024 (20 years, 115 days)
+  - A user talk page: 211.29.254.122 from 8 October 2006 to 29 December 2021 (15 years, 82 days)
+  - A file: File:Paintball attire.jpg from 5 December 2006 to 20 April 2023 (16 years, 136 days)
+  - A project page: Wikipedia:Featured list candidates/New England Patriots seasons/archive1 from 10 October 2007 to 15 May 2023 (15 years, 217 days)
+- **Longest undetected copyright violation**: Nicolás Espinoza from 9 March 2007 to 31 May 2025 (18 years, 83 days)
+- **Longest undetected hoax article**: Donovan Slacks from 2 November 2004 to 16 February 2024 (19 years, 106 days)
+- **Longest undetected patent nonsense page**: Wikipedia talk:Wikipedia Signpost/Archives/2013-04-15 from 27 September 2016 to 4 December 2022 (6 years, 68 days)
+- **Longest undetected patent nonsense page outside of projectspace**: Talk:Sombrero Galaxy/ ("the sobrereo galaxy fat ") from 22 January 2018 to 21 October 2023 (5 years, 272 days)
+- **Earliest known salting**: History on keyboard instruments, salted on 5 September 2004
+
+---
+
+### Chunk 17: Blocks
+**Content:**
+- **Longest known time under a temporary block**: 199.241.184.0/21 from 04:24, 14 October 2012 to 23:56, 31 July 2024 (11 years, 291 days)
+- **Longest known overturned indefinite block**: Fbob88 from 18:41, 12 March 2006 to 12:43, 3 May 2024 (18 years, 52 days)
+- **Longest known active indefinite block**: DW (indefinitely blocked on 30 January 2003 with no record of having been unblocked as of 19 April 2025)
+
+---
+
+### Chunk 18: Categories and Templates
+**Content:**
+- **Largest category**: Content, followed by Articles, followed by Main topic classifications
+  - Counting pages only (excluding subcategories): Articles with short description
+  - Largest non-maintenance: Living people
+  - Largest non-intentionally undivided: Album covers
+  - Largest non-files: Surnames
+- **Category in the largest number of languages**: Europe (291 languages)
+- **Category not in English**: Industry (manufacturing) (135 languages)
+- **Largest template by page size**: {{Map of heritage railways in Great Britain}} (2,040,080 bytes as of 29 December 2021)
+- **Largest navigation template**: Shakespeare's plays (1,837 wikilinks as of 15 June 2020)
+- **Template with the most transclusions**: {{Pagetype}} (13,870,818 as of 16 March 2022)
+- **Template with the most main-namespace transclusions**: {{Navbar}} (8,403,198 as of 10 August 2019)
+- **Module with the most invocations**: Arguments (29,371,486 as of 16 March 2022)
+
+---
+
+### Chunk 19: Milestones
+**Content:**
+- **Article number**:
+  - 1: Wikipedia, 15 January 2001
+  - 100,000: Hastings, New Zealand, 21 January 2003 (2 years, 6 days)
+  - 500,000: Special settlements in the Soviet Union, 17 March 2005 (2 years, 55 days)
+  - 1,000,000: Jordanhill railway station, 1 March 2006 (349 days)
+  - 2,000,000: El Hormiguero, 9 September 2007 (1 year, 192 days)
+  - 3,000,000: Beate Eriksen, 17 August 2009 (1 year, 342 days)
+  - 4,000,000: Ezbet El Borg, 13 July 2012 (2 years, 331 days)
+  - 5,000,000: Persoonia terminalis, 1 November 2015 (3 years, 111 days)
+  - 6,000,000: Maria Elise Turner Lauder, 23 January 2020 (4 years, 83 days)
+  - 7,000,000: Operators and Things, 28 May 2025 (5 years, 125 days)
+- **User number**:
+  - 100,000: Wakmah
+  - 1,000,000: Jchriscampbell, 27 February 2006
+  - 10,000,000: Simeon Stylites, 27 June 2009
+
+---
+
+### Chunk 20: High-Use Pages and Database Reports
+**Content:**
+- **Most linked-to categories**: (Not specified in detail)
+- **Most linked-to files**: (Not specified in detail)
+- **Most linked-to pages**: (Not specified in detail)
+- **Most transcluded pages**: (Not specified in detail)
+- **Pages with the most interwikis**: (Not specified in detail)
+- **Pages with the most revisions (article pages)**: (Not specified in detail)
+- **Database reports**:
+  - Long pages (all pages on the project)
+  - Talk pages by size
+  - Most-watched pages
+  - Most-watched pages by namespace
+  - Most-watched users
+  - Pages with the most revisions
+  - Long stubs
+
+---
+
+This division splits the data into 20 chunks, each focusing on a specific aspect of Wikipedia's history, structure, or statistics. Each chunk is labeled with a number and a descriptive title, and the content is grouped to maintain thematic coherence. If you need further refinements, such as smaller or larger chunks or a different grouping strategy, please let me know!
+* **Editors List:** A list of the magazine's editors is provided, starting with Archibald Cary Coolidge (1922–1928) and including Hamilton Fish Armstrong, William P. Bundy, William G. Hyland, James F. Hoge, Jr., Gideon Rose, and the current editor, Daniel Kurtz-Phelan (2021–present).
